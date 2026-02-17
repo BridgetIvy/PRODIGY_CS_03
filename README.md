@@ -29,7 +29,7 @@ Based on the total score, the password is classified accordingly.
 
 ## How to Run
 
-1. Clone to repository: git clone: https://github.com/BridgetIvy/PRODIGY_CS_03
+1. Clone to repository: git clone: https://github.com/BridgetIvy/PRODIGY_CS_03.git
 
 2. Navigate into the folder: cd PRODIGY_CS_03
 
